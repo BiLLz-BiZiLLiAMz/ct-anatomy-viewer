@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TenMed Slicer: Head and Neck has moved</title>
+<script>
+(function () {
+  var base = "https://tenmed-hn-slicer.pages.dev/";
+  var p = location.pathname.replace(/^\/ct-anatomy-viewer\/?/, "");
+  if (p === "" || p === "index.html") p = "";
+  else if (p === "atlas.html" || p === "atlas") p = "atlas";
+  var url = base + p + location.search + location.hash;
+  location.replace(url);
+})();
+</script>
+</head>
+<body>
+<p><a href="https://tenmed-hn-slicer.pages.dev/">TenMed Slicer: Head and Neck has moved</a></p>
+</body>
+</html>
